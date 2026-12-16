@@ -1,6 +1,7 @@
 package com.example.helloworld;
 
 import com.example.helloworld.models.Todo;
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Page;
 import org.springframework.http.HttpStatus;
@@ -9,9 +10,12 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
+import static java.rmi.server.LogStream.log;
+
 
 @RestController
 @RequestMapping("API/V1/Todo")
+@Slf4j
 public class TodoController {
     @Autowired
     private TodoService todoService;
@@ -25,7 +29,7 @@ public class TodoController {
             return new ResponseEntity<Todo>(createdTodo, HttpStatus.OK);
 
         } catch (RuntimeException exception) {
-
+          log.error("here you got an Error");
             return ResponseEntity.notFound().build();
         }
     }
