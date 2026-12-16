@@ -84,8 +84,9 @@ Through this project, I am learning:
 - Controller, Service, and Repository layers.
 - Dependency Injection.
 - Spring Data JPA.
-- Database integration.
-
+- h2-Database integration.
+- Postgresql Database integration
+- Paginated feature Developed
 ## Author
 
 Software Engineering Undergraduate
