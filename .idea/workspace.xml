@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="600749b2-7ff4-42c3-8c82-7ee8ee51a0fe" name="Changes" comment="" />
+    <list default="true" id="600749b2-7ff4-42c3-8c82-7ee8ee51a0fe" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/helloworld/src/main/java/com/example/helloworld/TodoController.java" beforeDir="false" afterPath="$PROJECT_DIR$/helloworld/src/main/java/com/example/helloworld/TodoController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/helloworld/src/main/java/com/example/helloworld/TodoService.java" beforeDir="false" afterPath="$PROJECT_DIR$/helloworld/src/main/java/com/example/helloworld/TodoService.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -37,61 +41,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.2044755146759807" />
-      <entry key="MS500" value="1.741654217828037" />
-      <entry key="S2" value="2.674223101615497" />
-      <entry key="S5" value="3.6866285155303378" />
-      <entry key="S10" value="4.253157765343457" />
-      <entry key="S30" value="4.727679790632621" />
-      <entry key="S60" value="4.86068079429273" />
-      <entry key="M2" value="4.92953160054957" />
-      <entry key="M5" value="4.971616944321491" />
-      <entry key="M10" value="4.991701906179727" />
-      <entry key="M15" value="5.103433874418425" />
-      <entry key="M30" value="7.164718175034296" />
-      <entry key="H1" value="14.601279925420005" />
-      <entry key="H2" value="27.09265255826754" />
-      <entry key="H4" value="46.0000581739081" />
-      <entry key="D1" value="97.1887867878957" />
-      <entry key="W1" value="114.66905747497276" />
+      <entry key="MS100" value="3.8322784030939835E-25" />
+      <entry key="MS500" value="1.3082520090243095E-5" />
+      <entry key="S2" value="0.06015777285543172" />
+      <entry key="S5" value="0.3483919714414724" />
+      <entry key="S10" value="0.8746131334698132" />
+      <entry key="S30" value="3.436154065522387" />
+      <entry key="S60" value="6.291614644345183" />
+      <entry key="M2" value="9.806834140379806" />
+      <entry key="M5" value="15.664270775246962" />
+      <entry key="M10" value="19.91956657839113" />
+      <entry key="M15" value="21.876407678293308" />
+      <entry key="M30" value="24.20760571597087" />
+      <entry key="H1" value="25.54003562165829" />
+      <entry key="H2" value="26.390211496013936" />
+      <entry key="H4" value="32.175632905293064" />
+      <entry key="D1" value="167.25246066263136" />
+      <entry key="W1" value="278.1021063326041" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="5.90034346714E-312" />
-      <entry key="S60" value="2.429063373878286E-156" />
-      <entry key="M2" value="1.5612788207205324E-78" />
-      <entry key="M5" value="9.693088792919391E-32" />
-      <entry key="M10" value="8.721425798883722E-16" />
-      <entry key="M15" value="2.478891351311783E-10" />
-      <entry key="M30" value="8.815918049667674E-5" />
-      <entry key="H1" value="0.06298090928249934" />
-      <entry key="H2" value="1.8556633155043705" />
-      <entry key="H4" value="10.419173291807898" />
-      <entry key="D1" value="44.734821530349265" />
-      <entry key="W1" value="57.53296442917152" />
+      <entry key="MS100" value="1.0000000000000007" />
+      <entry key="MS500" value="1.000898621522789" />
+      <entry key="S2" value="1.178502947137643" />
+      <entry key="S5" value="1.6464863757627568" />
+      <entry key="S10" value="2.2986346759641365" />
+      <entry key="S30" value="4.187428524257889" />
+      <entry key="S60" value="6.1798178196424445" />
+      <entry key="M2" value="9.52894616743949" />
+      <entry key="M5" value="15.587124228471652" />
+      <entry key="M10" value="19.674033651473657" />
+      <entry key="M15" value="21.472482680222242" />
+      <entry key="M30" value="23.561600356802437" />
+      <entry key="H1" value="24.732982456094224" />
+      <entry key="H2" value="25.3560410278319" />
+      <entry key="H4" value="25.978732266903243" />
+      <entry key="D1" value="50.94013800298016" />
+      <entry key="W1" value="79.68469408851713" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.0326269885178132" />
-      <entry key="MS500" value="1.6155458339574231" />
-      <entry key="S2" value="2.631143850799688" />
-      <entry key="S5" value="3.6676668265431402" />
-      <entry key="S10" value="4.243291037051508" />
-      <entry key="S30" value="4.724291637093602" />
-      <entry key="S60" value="4.8589733164398465" />
-      <entry key="M2" value="4.9286744301366765" />
-      <entry key="M5" value="4.9712732418716845" />
-      <entry key="M10" value="4.991529794889015" />
-      <entry key="M15" value="5.103317672144529" />
-      <entry key="M30" value="7.16473444520488" />
-      <entry key="H1" value="14.664144837804029" />
-      <entry key="H2" value="28.947335726463574" />
-      <entry key="H4" value="56.41637555831775" />
-      <entry key="D1" value="141.92143984146776" />
-      <entry key="W1" value="172.20161903280598" />
+      <entry key="MS100" value="5.8784050017228665E-8" />
+      <entry key="MS500" value="0.03592171849374453" />
+      <entry key="S2" value="0.5665917258004485" />
+      <entry key="S5" value="1.4719960211540273" />
+      <entry key="S10" value="2.726097933065163" />
+      <entry key="S30" value="7.234874719551054" />
+      <entry key="S60" value="12.134019591337111" />
+      <entry key="M2" value="19.058147879478398" />
+      <entry key="M5" value="31.067012340028363" />
+      <entry key="M10" value="39.47734075938146" />
+      <entry key="M15" value="43.26437912807268" />
+      <entry key="M30" value="47.722897001666176" />
+      <entry key="H1" value="50.24873005501513" />
+      <entry key="H2" value="51.73380693115332" />
+      <entry key="H4" value="58.1479751572882" />
+      <entry key="D1" value="218.19030385962938" />
+      <entry key="W1" value="357.7862673489338" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -102,27 +106,27 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.HelloworldApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/Downloads/helloworld&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.fonts.default&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.HelloworldApplication.executor": "Run",
+    "Application.Main.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/Downloads/helloworld",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "editor.preferences.fonts.default"
   }
-}</component>
+}]]></component>
   <component name="RunManager" selected="Application.HelloworldApplication">
     <configuration name="HelloworldApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.example.helloworld.HelloworldApplication" />
@@ -176,16 +180,5 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
-  </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/helloworld/src/main/java/com/example/helloworld/TodoController.java</url>
-          <line>36</line>
-          <option name="timeStamp" value="1" />
-        </line-breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
   </component>
 </project>

@@ -2,6 +2,7 @@ package com.example.helloworld;
 
 import com.example.helloworld.models.Todo;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.data.domain.Page;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -60,6 +61,10 @@ public class TodoController {
         return ResponseEntity.ok("delete successs fully");
 
     }
-
+   @GetMapping("/page")
+    public  ResponseEntity<Page<Todo>> showAll(@RequestParam int page , @RequestParam int size)
+   {
+       return new ResponseEntity<>(todoService.paginated(page, size),HttpStatus.OK) ;
+   }
 
 }

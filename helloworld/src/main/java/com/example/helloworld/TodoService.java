@@ -2,6 +2,9 @@ package com.example.helloworld;
 
 import com.example.helloworld.models.Todo;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Pageable;
 import org.springframework.stereotype.Component;
 import org.springframework.stereotype.Service;
 
@@ -34,5 +37,11 @@ public class TodoService {
     Todo updateTodo(Todo todo)
     {
         return todoRepository.save(todo);
+    }
+
+    Page<Todo>  paginated(int page, int size )
+    {
+        Pageable pageable = PageRequest.of(page, size);
+        return todoRepository.findAll(pageable);
     }
 }
